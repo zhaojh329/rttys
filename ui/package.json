@@ -15,7 +15,7 @@
     "@xterm/xterm": "^5.5.0",
     "element-plus": "^2.10.1",
     "simple-keyboard": "^3.8.69",
-    "vue": "^3.5.16",
+    "vue": "^3.5.46",
     "vue-axios": "^3.5.2",
     "vue-clipboard3": "^2.0.0",
     "vue-i18n": "^11.1.5",
